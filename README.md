@@ -62,5 +62,4 @@ Saya menggunakan **Claude (Anthropic)** untuk: membantu merancang langkah analis
 **Yang saya ubah dari output AI:** 
 1. Saya menjalankan seluruh kode sendiri di Google Colab dan memeriksa angka pada teks dengan output notebook.
 2. Saya memutuskan sendiri untuk mempertahankan baris duplikat dan tagihan negatif
-3. Memilih Logistic Regression sebagai model final berdasarkan total biaya terendah
-4. Menyederhanakan cakupan project
+3. Saya memilih Logistic Regression sebagai model final dan menyederhanakan cakupan proyek.
